@@ -183,7 +183,7 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-formats"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "oxiguitar-model",
  "oxiguitar-plugin",
@@ -209,7 +209,7 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-gp-plugin"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "oxiguitar-formats",
  "oxiguitar-plugin",
@@ -217,7 +217,7 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-gp3-plugin"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "oxiguitar-formats",
  "oxiguitar-plugin",
@@ -225,7 +225,7 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-gp4-plugin"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "oxiguitar-formats",
  "oxiguitar-plugin",
@@ -233,7 +233,7 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-gp5-plugin"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "oxiguitar-formats",
  "oxiguitar-plugin",
@@ -241,7 +241,7 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-gpx-plugin"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "oxiguitar-formats",
  "oxiguitar-plugin",
