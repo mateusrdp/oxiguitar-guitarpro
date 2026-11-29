@@ -515,7 +515,7 @@ fn free_time_round_trips() {
 }
 
 #[test]
-fn the_marks_of_interface_1_6_round_trip() {
+fn the_palette_s_marks_round_trip() {
     use oxiguitar_model::{
         Barre, Beaming, Fade, Fermata, FermataKind, Golpe, Hairpin, Ornament, Ottava, Pedal,
         Rasgueado, Ratio, Simile, Spelling, StrokeDirection, Vibrato, Wah,
