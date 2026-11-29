@@ -7,7 +7,7 @@
 //! reader and writer only. The host recognises a file as this format from the
 //! signatures in `manifest.json`, without loading the plugin.
 
-use oxiguitar_plugin::{Error, FormatReader, FormatWriter2, Host, Plugin, Read, Written, score2};
+use oxiguitar_plugin::{Error, FormatReader, FormatWriter, Host, Plugin, Read, Written, score};
 
 /// The format's id in `manifest.json`.
 pub const FORMAT: &str = "gp5";
@@ -25,9 +25,8 @@ impl Plugin for Gp5 {
         (format == FORMAT).then_some(self as &dyn FormatReader)
     }
 
-    // Interface 1.2: the score version 2, which holds what the writer needs.
-    fn writer2(&self, format: &str) -> Option<&dyn FormatWriter2> {
-        (format == FORMAT).then_some(self as &dyn FormatWriter2)
+    fn writer(&self, format: &str) -> Option<&dyn FormatWriter> {
+        (format == FORMAT).then_some(self as &dyn FormatWriter)
     }
 }
 
@@ -37,8 +36,8 @@ impl FormatReader for Gp5 {
     }
 }
 
-impl FormatWriter2 for Gp5 {
-    fn write(&self, score: &score2::Score2) -> Result<Written, Error> {
+impl FormatWriter for Gp5 {
+    fn write(&self, score: &score::Score) -> Result<Written, Error> {
         oxiguitar_formats::plugin::write_gp5(score)
     }
 }
@@ -77,14 +76,14 @@ mod tests {
             .unwrap()
             .read(&fixture("gp5"))
             .unwrap();
-        let score = oxiguitar_formats::plugin::read2(&fixture("gp5"))
+        let score = oxiguitar_formats::plugin::read(&fixture("gp5"))
             .unwrap()
             .score;
-        let written = plugin.writer2(FORMAT).unwrap().write(&score).unwrap();
+        let written = plugin.writer(FORMAT).unwrap().write(&score).unwrap();
         assert!(written.losses.is_empty(), "{:?}", written.losses);
         let again = plugin.reader(FORMAT).unwrap().read(&written.data).unwrap();
         assert_eq!(again.score, read.score);
-        assert!(plugin.writer2("gp").is_none());
+        assert!(plugin.writer("gp").is_none());
     }
 
     #[test]

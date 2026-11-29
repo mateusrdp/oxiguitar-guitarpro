@@ -8,6 +8,13 @@ the plugins' own; the plugin interface they use is in each plugin's
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-11-29
+
+### Changed
+
+- **Plugin interface 3.0** (mateusrdp/oxiguitar#358): the manifests ask for `"3.0"` and the SDK is at the commit of that pull request until OxiGuitar 0.25.0 tags it. Interface 3.0 has one score and one reader and writer trait, so the Guitar Pro 3, 4 and 5 readers now hand the host everything they read, as the .gp and .gpx readers did. The plugins need OxiGuitar 0.25 or later, which no longer loads plugins built for interface 2.
+- **The SDK is at the tag `v0.24.0`** (OxiGuitar 0.24.0) instead of a commit of mateusrdp/oxiguitar#350 from before its release.
+
 ## [0.4.0] - 2026-11-29
 
 ### Changed
