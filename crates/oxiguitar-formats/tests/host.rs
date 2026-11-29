@@ -281,10 +281,10 @@ fn a_disabled_plugin_and_no_plugin_at_all() {
 }
 
 #[test]
-fn format_plugins_add_no_tabs_and_hear_no_events() {
+fn format_plugins_add_no_views_and_hear_no_events() {
     use oxiguitar_host::api::event::{Event, EventKind};
     let plugins = plugins();
-    assert!(plugins.tabs().is_empty());
+    assert!(plugins.views().is_empty());
     for kind in [EventKind::Score, EventKind::Selection, EventKind::Playback] {
         assert!(!plugins.wants(kind));
     }
