@@ -8,6 +8,10 @@ the plugins' own; the plugin interface they use is in each plugin's
 
 ## [Unreleased]
 
+### Changed
+
+- **The SDK is at the tag `v0.24.0`** (OxiGuitar 0.24.0) instead of a commit of mateusrdp/oxiguitar#350 from before its release.
+
 ## [0.4.0] - 2026-11-29
 
 ### Changed
