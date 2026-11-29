@@ -8,6 +8,8 @@ the plugins' own; the plugin interface they use is in each plugin's
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-11-29
+
 ### Changed
 
 - The SDK is at its tag, `v0.25.0` (plugin interface 3.0), where the last release named the commit of mateusrdp/oxiguitar#358 before the tag existed.
