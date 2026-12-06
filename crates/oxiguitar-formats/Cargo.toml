@@ -38,7 +38,7 @@ zip.workspace = true
 oxiguitar-model = { workspace = true, features = ["wire"] }
 oxiguitar-plugin-api.workspace = true
 # tests/host.rs: the five plugins as .oxp files, through OxiGuitar's plugin host.
-oxiguitar-host = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.25.0" }
+oxiguitar-host = { git = "https://github.com/mateusrdp/oxiguitar", rev = "ff9d032ad3c8feba775886045bb52ebd3fa8f3ed" }
 oxiguitar-plugin-test.workspace = true
 serde_json.workspace = true
 
