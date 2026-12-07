@@ -635,6 +635,9 @@ impl Reader<'_> {
             clef: score.tracks.get(ti).map_or(Clef::Treble8vb, clef_for),
             voices: Vec::new(),
             simile: None,
+            // Guitar Pro keeps no colours of a track's own for a bar.
+            bar_color: None,
+            bar_fill: None,
         };
         let voices = if self.is(5) { 2 } else { 1 };
         for vi in 0..voices {
