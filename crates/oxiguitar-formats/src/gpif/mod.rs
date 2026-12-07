@@ -882,6 +882,9 @@ impl<'a> Reader<'a> {
             clef,
             voices: Vec::new(),
             simile,
+            // Guitar Pro keeps no colours of a track's own for a bar.
+            bar_color: None,
+            bar_fill: None,
         };
         let ids: Vec<&str> = el
             .child_text("Voices")
@@ -1131,6 +1134,8 @@ fn empty_bar(ctx: &TrackContext) -> Bar {
             Clef::Treble
         },
         voices: vec![Voice::default()],
+        bar_color: None,
+        bar_fill: None,
     }
 }
 
