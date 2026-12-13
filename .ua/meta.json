@@ -1,34 +1,37 @@
 {
-  "lastAnalyzedCommit": "6b581e307e6cacdc7ff73833c7ec31296d7ddb02",
-  "graphCommit": "6b581e307e6cacdc7ff73833c7ec31296d7ddb02",
-  "analyzedAt": "2026-11-26T22:00:00.000Z",
+  "lastAnalyzedCommit": "0e1f9250b64fcfff3b553521e72f4360747850c4",
+  "graphCommit": "0e1f9250b64fcfff3b553521e72f4360747850c4",
+  "analyzedAt": "2026-12-12T02:06:32.000Z",
+  "lastAnalyzedAt": "2026-12-12T02:06:32.000Z",
+  "gitCommitHash": "0e1f9250b64fcfff3b553521e72f4360747850c4",
   "graphVersion": "1.0.0",
+  "version": "1.0.0",
+  "analyzedFiles": 282,
   "stats": {
-    "totalNodes": 86,
-    "totalEdges": 65,
-    "totalLayers": 11,
-    "totalTourStops": 7,
-    "filesScanned": 50,
+    "totalNodes": 451,
+    "totalEdges": 660,
+    "totalLayers": 7,
+    "totalTourStops": 8,
+    "filesScanned": 282,
     "nodeTypes": {
       "pipeline": 6,
-      "document": 12,
-      "config": 9,
-      "script": 7,
-      "docs": 1,
-      "file": 50,
-      "asset": 1
+      "config": 21,
+      "document": 19,
+      "file": 236,
+      "function": 140,
+      "class": 29
     },
     "edgeTypes": {
-      "related": 3,
-      "uses": 3,
-      "validates": 1,
-      "links_to": 7,
-      "references": 2,
-      "depends-on": 32,
-      "tests": 16,
-      "reads": 1
+      "depends_on": 13,
+      "configures": 24,
+      "documents": 143,
+      "references": 152,
+      "contains": 169,
+      "imports": 69,
+      "exports": 76,
+      "tested_by": 14
     },
-    "layersCovered": 86,
+    "layersCovered": 282,
     "unassignedFileNodes": 0
   }
 }
