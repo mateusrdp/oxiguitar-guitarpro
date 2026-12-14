@@ -3,18 +3,27 @@
   "project": {
     "name": "oxiguitar-guitarpro",
     "languages": [
-      "rust",
-      "python",
-      "shell",
+      "dict",
+      "gp",
+      "gp3",
+      "gp4",
+      "gp5",
+      "gpif",
+      "gpx",
+      "javascript",
+      "json",
       "markdown",
+      "python",
+      "rust",
+      "shell",
       "toml",
-      "yaml",
-      "json"
+      "txt",
+      "yaml"
     ],
     "frameworks": [],
     "description": "OxiGuitar's Guitar Pro plugins: one .oxp per file generation — gp3/gp4/gp5 read the binary formats, gpx reads Guitar Pro 6's XML container and gp reads and writes Guitar Pro 7-8's ZIP-wrapped XML. File type is decided from contents, never the extension. Built on OxiGuitar's plugin SDK and score model; the plugins only read and write files — sound comes from other plugins.",
-    "analyzedAt": "2026-12-12T02:06:32.000Z",
-    "gitCommitHash": "0e1f9250b64fcfff3b553521e72f4360747850c4"
+    "analyzedAt": "2026-12-14T13:03:42.594Z",
+    "gitCommitHash": "61ab8162632af204bee02d2ab9a59a1a4d512841"
   },
   "nodes": [
     {
@@ -144,18 +153,6 @@
         "formatting"
       ],
       "complexity": "simple"
-    },
-    {
-      "id": "document:CHANGELOG.md",
-      "type": "document",
-      "name": "CHANGELOG.md",
-      "filePath": "CHANGELOG.md",
-      "summary": "The version history, newest first: what each reader and writer gained or fixed per release, the losses they log, and the issues and pull requests behind them.",
-      "tags": [
-        "changelog",
-        "releases"
-      ],
-      "complexity": "moderate"
     },
     {
       "id": "document:CLAUDE.md",
@@ -6637,6 +6634,18 @@
       ],
       "complexity": "complex",
       "languageNotes": "Python 3.8+, standard library only; long-running commands are streamed line by line into the log while a progress bar redraws on the terminal."
+    },
+    {
+      "id": "document:CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "CHANGELOG.md",
+      "summary": "The version history, newest first: what each reader and writer gained or fixed per release, the losses they log, and the issues and pull requests behind them.",
+      "tags": [
+        "changelog",
+        "releases"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -6680,385 +6689,385 @@
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp3",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp4",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp5",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/gp/oxiguitar-test-song.gpx",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/articulations.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/bass.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/beams-and-flags.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/beat-text.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/bends.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/chord-names.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/chords-and-accidentals.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/dark-page.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/dead-ghost-palm-mute.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/dots-and-ties.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/drop-d-and-capo.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/drums.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/dynamics-hidden.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/dynamics.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/effects-together.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/eight-tracks.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/empty-bars.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/four-voices.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/grace-notes.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/hammer-on-pull-off.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/harmonics.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/header-and-credits.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/key-signatures.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/layout-horizontal.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/layout-parchment.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/layout-vertical.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/let-ring.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/lyrics.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/notation-choice.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/notes-and-rests.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/page-breaks.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/paper-letter.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/piano-grand-staff.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/repeats-and-endings.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/rhythm-on-tab.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/sections-and-directions.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/seven-string.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/slides.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/standard-only.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/strings-treble-and-bass.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/strums-and-techniques.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/tall-system-shrinks.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/tempo-changes.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/time-signatures.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/tremolo-picking.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/triplets.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/two-voices.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/unusual-tuplets.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/vibrato-and-trill.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
       "target": "file:fixtures/reference/whammy-and-fade-in.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "pipeline:.github/workflows/interop.yml",
@@ -7128,14 +7137,14 @@
       "target": "document:CONTRIBUTING.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:README.md",
       "target": "document:fuzz/README.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:README.md",
@@ -7156,56 +7165,56 @@
       "target": "document:docs/manual/src/README.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/credits.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/features.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/how-it-works.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/install.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/requirements.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/testing.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/use-cases.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/credits.md",
@@ -7390,13 +7399,6 @@
       "weight": 0.6
     },
     {
-      "source": "document:.github/pull_request_template.md",
-      "target": "document:CHANGELOG.md",
-      "type": "references",
-      "direction": "forward",
-      "weight": 1.0
-    },
-    {
       "source": "document:corpus/README.md",
       "target": "config:corpus/MANIFEST.toml",
       "type": "documents",
@@ -7404,46 +7406,25 @@
       "weight": 0.5
     },
     {
-      "source": "file:crates/oxiguitar-formats/examples/corpus_manifest/main.rs",
-      "target": "file:crates/oxiguitar-formats/examples/corpus_manifest/sha256.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/examples/corpus_manifest/main.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
       "source": "file:crates/oxiguitar-formats/examples/corpus_manifest/sha256.rs",
       "target": "function:crates/oxiguitar-formats/examples/corpus_manifest/sha256.rs:hex_digest",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/examples/write_gp.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/examples/write_gp.rs",
       "target": "function:crates/oxiguitar-formats/examples/write_gp.rs:notes",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
       "target": "class:crates/oxiguitar-formats/src/binary.rs:Cursor",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7454,17 +7435,10 @@
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/binary.rs",
       "target": "function:crates/oxiguitar-formats/src/binary.rs:byte_size_string",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7478,7 +7452,7 @@
       "target": "function:crates/oxiguitar-formats/src/binary.rs:bytes",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7492,7 +7466,7 @@
       "target": "function:crates/oxiguitar-formats/src/binary.rs:count",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7506,7 +7480,7 @@
       "target": "function:crates/oxiguitar-formats/src/binary.rs:decode_text",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7520,7 +7494,7 @@
       "target": "function:crates/oxiguitar-formats/src/binary.rs:encode_text",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7534,7 +7508,7 @@
       "target": "function:crates/oxiguitar-formats/src/binary.rs:int_byte_size_string",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7548,7 +7522,7 @@
       "target": "function:crates/oxiguitar-formats/src/binary.rs:int_size_string",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/binary.rs",
@@ -7562,7 +7536,7 @@
       "target": "class:crates/oxiguitar-formats/src/container.rs:GpFiles",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
@@ -7570,20 +7544,13 @@
       "type": "exports",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/container.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
       "target": "function:crates/oxiguitar-formats/src/container.rs:bcfs_files",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
@@ -7597,7 +7564,7 @@
       "target": "function:crates/oxiguitar-formats/src/container.rs:bcfz_decompress",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
@@ -7611,14 +7578,14 @@
       "target": "function:crates/oxiguitar-formats/src/container.rs:bit",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
       "target": "function:crates/oxiguitar-formats/src/container.rs:gp7",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
@@ -7632,7 +7599,7 @@
       "target": "function:crates/oxiguitar-formats/src/container.rs:gpx",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
@@ -7646,7 +7613,7 @@
       "target": "function:crates/oxiguitar-formats/src/container.rs:part_configuration",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/container.rs",
@@ -7660,14 +7627,14 @@
       "target": "function:crates/oxiguitar-formats/src/container.rs:read_zip_entry",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
       "target": "class:crates/oxiguitar-formats/src/detect.rs:Format",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
@@ -7681,7 +7648,7 @@
       "target": "function:crates/oxiguitar-formats/src/detect.rs:describe",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
@@ -7695,7 +7662,7 @@
       "target": "function:crates/oxiguitar-formats/src/detect.rs:detect",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
@@ -7709,14 +7676,14 @@
       "target": "function:crates/oxiguitar-formats/src/detect.rs:detect_text",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
       "target": "function:crates/oxiguitar-formats/src/detect.rs:usual_extension",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
@@ -7730,7 +7697,7 @@
       "target": "function:crates/oxiguitar-formats/src/detect.rs:zip_entry_names",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/detect.rs",
@@ -7744,7 +7711,7 @@
       "target": "class:crates/oxiguitar-formats/src/error.rs:ImportLog",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7758,7 +7725,7 @@
       "target": "class:crates/oxiguitar-formats/src/error.rs:LogEntry",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7772,7 +7739,7 @@
       "target": "class:crates/oxiguitar-formats/src/error.rs:ReadError",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7786,7 +7753,7 @@
       "target": "class:crates/oxiguitar-formats/src/error.rs:ReadErrorKind",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7800,7 +7767,7 @@
       "target": "class:crates/oxiguitar-formats/src/error.rs:Severity",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7814,7 +7781,7 @@
       "target": "function:crates/oxiguitar-formats/src/error.rs:add",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7828,14 +7795,14 @@
       "target": "function:crates/oxiguitar-formats/src/error.rs:fmt",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
       "target": "function:crates/oxiguitar-formats/src/error.rs:warning_count",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7849,7 +7816,7 @@
       "target": "function:crates/oxiguitar-formats/src/error.rs:within",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/error.rs",
@@ -7863,7 +7830,7 @@
       "target": "class:crates/oxiguitar-formats/src/gp/effects.rs:BeatNoteEffects",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
@@ -7874,24 +7841,10 @@
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
-      "target": "file:crates/oxiguitar-formats/src/binary.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/effects.rs:apply",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
@@ -7905,7 +7858,7 @@
       "target": "function:crates/oxiguitar-formats/src/gp/effects.rs:stroke_speed",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
@@ -7919,7 +7872,7 @@
       "target": "class:crates/oxiguitar-formats/src/gp/mod.rs:GpRead",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
@@ -7927,139 +7880,111 @@
       "type": "exports",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/binary.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/gp/effects.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/gp/write.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:add_chord",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:bars",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:beat",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:channels",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:default",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:directions",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:duration",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:info",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:lyrics",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:master_bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:mix_table_change",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:note",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:page_setup",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:read",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
@@ -8073,42 +7998,42 @@
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:rse_instrument",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:song",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:track",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:track_rse",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/mod.rs:voice",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "class:crates/oxiguitar-formats/src/gp/write.rs:Gp5Written",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
@@ -8116,286 +8041,272 @@
       "type": "exports",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
-      "target": "file:crates/oxiguitar-formats/src/binary.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:bars",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:beat",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:beat_effects",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:beat_effects_flags",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:bend",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:byte_size_string",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:channels",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:chord",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:directions",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:drum_strings",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:duration_codes",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:encode",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:finger",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:grace_before",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:harmonic",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:info",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:int_byte_size_string",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:int_size_string",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:lyrics",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:master_bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:master_bars",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:mix_table_change",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:new",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:note",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:page_setup",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:place",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:place_note",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:placement",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:plan_tracks",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:song",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:stroke_code",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:tempo",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:track",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:tuning_of",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:unheld_beat_marks",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:voice",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
       "target": "function:crates/oxiguitar-formats/src/gp/write.rs:write",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
@@ -8406,17 +8317,10 @@
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/effects.rs",
-      "target": "file:crates/oxiguitar-formats/src/xml.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/effects.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/effects.rs:ottava",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/effects.rs",
@@ -8430,7 +8334,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/mod.rs:GpifRead",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8444,7 +8348,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/mod.rs:Reader",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8452,76 +8356,41 @@
       "type": "exports",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/container.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/gpif/effects.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/xml.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:beat",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:chord_diagram",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:clef",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:default_beside",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8535,7 +8404,7 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:default_rows",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8549,21 +8418,21 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:duration",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:follow_tie",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:is_default_layout",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8577,21 +8446,21 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:master_bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:new",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:properties",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8605,7 +8474,7 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:read_gp7",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8619,7 +8488,7 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:read_gpx",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
@@ -8633,49 +8502,49 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:score",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:score_info",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:staff",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:tempo",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:track",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/mod.rs:voice",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
       "target": "class:crates/oxiguitar-formats/src/gpif/write/chord.rs:Degree",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
@@ -8689,7 +8558,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/write/chord.rs:NoteName",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
@@ -8703,7 +8572,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/write/chord.rs:Spelling",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
@@ -8717,7 +8586,7 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/write/chord.rs:accidental",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
@@ -8731,7 +8600,7 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/write/chord.rs:mark_omitted",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
@@ -8745,14 +8614,14 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/write/chord.rs:pitch_class",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/chord.rs:spell",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
@@ -8766,7 +8635,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/write/mod.rs:GpWritten",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
@@ -8774,146 +8643,125 @@
       "type": "exports",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
-      "target": "file:crates/oxiguitar-formats/src/gpif/write/tables.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "file:fixtures/reference/piano-grand-staff.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:beat",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:diagram_item",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:document",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:fit_curve",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:info",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:master_bar",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:master_track",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:new",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:note",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:plan",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:rhythm",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:staff",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:track",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
       "target": "function:crates/oxiguitar-formats/src/gpif/write/mod.rs:write_gp",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
@@ -8927,7 +8775,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/write/tables.rs:Articulation",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/tables.rs",
@@ -8941,7 +8789,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/write/tables.rs:DrumElement",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/tables.rs",
@@ -8955,7 +8803,7 @@
       "target": "class:crates/oxiguitar-formats/src/gpif/write/tables.rs:Sound",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/tables.rs",
@@ -8969,7 +8817,7 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/write/tables.rs:drum_articulation",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/gpif/write/tables.rs",
@@ -8983,14 +8831,14 @@
       "target": "function:crates/oxiguitar-formats/src/gpif/write/tables.rs:new",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
       "target": "class:crates/oxiguitar-formats/src/lib.rs:Imported",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
@@ -9004,7 +8852,7 @@
       "target": "class:crates/oxiguitar-formats/src/lib.rs:Written",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
@@ -9012,62 +8860,6 @@
       "type": "exports",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/binary.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/container.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/detect.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/gp/mod.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/plugin.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/xml.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
@@ -9137,7 +8929,7 @@
       "target": "function:crates/oxiguitar-formats/src/lib.rs:read",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
@@ -9151,7 +8943,7 @@
       "target": "function:crates/oxiguitar-formats/src/lib.rs:write_gp",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
@@ -9165,7 +8957,7 @@
       "target": "function:crates/oxiguitar-formats/src/lib.rs:write_gp5",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/lib.rs",
@@ -9179,7 +8971,7 @@
       "target": "function:crates/oxiguitar-formats/src/plugin.rs:error",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/plugin.rs",
@@ -9193,7 +8985,7 @@
       "target": "function:crates/oxiguitar-formats/src/plugin.rs:log",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/plugin.rs",
@@ -9207,7 +8999,7 @@
       "target": "function:crates/oxiguitar-formats/src/plugin.rs:read",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/plugin.rs",
@@ -9221,7 +9013,7 @@
       "target": "function:crates/oxiguitar-formats/src/plugin.rs:write_gp",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/plugin.rs",
@@ -9235,7 +9027,7 @@
       "target": "function:crates/oxiguitar-formats/src/plugin.rs:write_gp5",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/plugin.rs",
@@ -9249,7 +9041,7 @@
       "target": "class:crates/oxiguitar-formats/src/xml.rs:Document",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
@@ -9263,7 +9055,7 @@
       "target": "class:crates/oxiguitar-formats/src/xml.rs:Element",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
@@ -9274,17 +9066,10 @@
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
-      "target": "file:crates/oxiguitar-formats/src/error.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/src/xml.rs",
       "target": "function:crates/oxiguitar-formats/src/xml.rs:attr",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
@@ -9298,7 +9083,7 @@
       "target": "function:crates/oxiguitar-formats/src/xml.rs:children",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
@@ -9312,7 +9097,7 @@
       "target": "function:crates/oxiguitar-formats/src/xml.rs:decode",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
@@ -9326,7 +9111,7 @@
       "target": "function:crates/oxiguitar-formats/src/xml.rs:parse",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/src/xml.rs",
@@ -9340,63 +9125,14 @@
       "target": "function:crates/oxiguitar-formats/src/xml.rs:push",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/corpus.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/corpus.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/compare.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/corpus.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/corpus.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/corpus.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/pick.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gp5_round_trip.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gp5_round_trip.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/corpus.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gp5_round_trip.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/pick.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/gp5_round_trip.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp5",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "config:docs/manual/book.toml",
@@ -9491,689 +9227,549 @@
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/compare.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/gp_writer.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/gpif_writer.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/song_check.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp3",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp4",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp5",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/gpif.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gpx",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/gp_writer.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/song_check.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp3",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp4",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp5",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gpx",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/bends.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/chord-names.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/drop-d-and-capo.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/effects-together.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/four-voices.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/header-and-credits.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/nylon-guitar-default.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/pianos-high-low.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/repeats-and-endings.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/sections-and-directions.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/tempo-changes.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/guitar_pro_7_6_own.rs",
       "target": "file:fixtures/guitar-pro-7.6/unusual-tuplets.gpif",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/host.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/host.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/corpus.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/host.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/pick.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp3",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp4",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp5",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gpx",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/articulations.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/bass.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/beams-and-flags.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/beat-text.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/bends.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/chord-names.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/chords-and-accidentals.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/dark-page.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/dead-ghost-palm-mute.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/dots-and-ties.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/drop-d-and-capo.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/drums.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/dynamics-hidden.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/dynamics.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/effects-together.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/eight-tracks.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/empty-bars.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/four-voices.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/grace-notes.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/hammer-on-pull-off.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/harmonics.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/header-and-credits.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/key-signatures.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/layout-horizontal.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/layout-parchment.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/layout-vertical.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/let-ring.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/lyrics.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/notation-choice.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/notes-and-rests.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/page-breaks.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/paper-letter.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/piano-grand-staff.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/repeats-and-endings.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/rhythm-on-tab.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/sections-and-directions.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/seven-string.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/slides.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/standard-only.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/strings-treble-and-bass.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/strums-and-techniques.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/tall-system-shrinks.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/tempo-changes.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/time-signatures.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/tremolo-picking.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/triplets.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/two-voices.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/unusual-tuplets.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/vibrato-and-trill.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/host.rs",
       "target": "file:fixtures/reference/whammy-and-fade-in.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/plugin_formats.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/round_trip.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/round_trip.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/corpus.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/round_trip.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/pick.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "file:crates/oxiguitar-formats/tests/round_trip.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/support/pick.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/wire.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/wire.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/corpus.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:crates/oxiguitar-formats/tests/wire.rs",
-      "target": "file:crates/oxiguitar-formats/tests/support/pick.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
+      "weight": 1
     },
     {
       "source": "document:fixtures/guitar-pro-check/README.md",
@@ -10946,48 +10542,6 @@
       "weight": 0.5
     },
     {
-      "source": "file:fuzz/fuzz_targets/any_file.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:fuzz/fuzz_targets/gp_writer.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:fuzz/fuzz_targets/gpif.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:fuzz/fuzz_targets/guitar_pro_3_5.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:fuzz/fuzz_targets/guitar_pro_6.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:fuzz/fuzz_targets/guitar_pro_7.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
       "source": "config:plugins/gp/Cargo.toml",
       "target": "file:plugins/gp/src/lib.rs",
       "type": "configures",
@@ -11062,7 +10616,7 @@
       "target": "class:plugins/gp/src/lib.rs:Gp",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp/src/lib.rs",
@@ -11073,17 +10627,10 @@
     },
     {
       "source": "file:plugins/gp/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:plugins/gp/src/lib.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp/src/lib.rs",
@@ -11097,7 +10644,7 @@
       "target": "class:plugins/gp3/src/lib.rs:Gp3",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp3/src/lib.rs",
@@ -11108,17 +10655,10 @@
     },
     {
       "source": "file:plugins/gp3/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:plugins/gp3/src/lib.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp3",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp3/src/lib.rs",
@@ -11132,7 +10672,7 @@
       "target": "class:plugins/gp4/src/lib.rs:Gp4",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp4/src/lib.rs",
@@ -11143,17 +10683,10 @@
     },
     {
       "source": "file:plugins/gp4/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:plugins/gp4/src/lib.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp4",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp4/src/lib.rs",
@@ -11167,7 +10700,7 @@
       "target": "class:plugins/gp5/src/lib.rs:Gp5",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp5/src/lib.rs",
@@ -11178,17 +10711,10 @@
     },
     {
       "source": "file:plugins/gp5/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:plugins/gp5/src/lib.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gp5",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gp5/src/lib.rs",
@@ -11202,7 +10728,7 @@
       "target": "class:plugins/gpx/src/lib.rs:Gpx",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gpx/src/lib.rs",
@@ -11213,17 +10739,10 @@
     },
     {
       "source": "file:plugins/gpx/src/lib.rs",
-      "target": "file:crates/oxiguitar-formats/src/lib.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7
-    },
-    {
-      "source": "file:plugins/gpx/src/lib.rs",
       "target": "file:fixtures/gp/oxiguitar-test-song.gpx",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:plugins/gpx/src/lib.rs",
@@ -11259,6 +10778,277 @@
       "type": "depends_on",
       "direction": "forward",
       "weight": 0.6
+    },
+    {
+      "source": "document:.github/pull_request_template.md",
+      "target": "document:CHANGELOG.md",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/examples/corpus_manifest/main.rs",
+      "target": "file:crates/oxiguitar-formats/examples/corpus_manifest/sha256.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/binary.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/container.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
+      "target": "file:crates/oxiguitar-formats/src/binary.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/effects.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/binary.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/gp/effects.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/gp/write.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
+      "target": "file:crates/oxiguitar-formats/src/binary.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gp/write.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/effects.rs",
+      "target": "file:crates/oxiguitar-formats/src/xml.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/container.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/gpif/effects.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/xml.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/gpif/write/chord.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/gpif/write/mod.rs",
+      "target": "file:crates/oxiguitar-formats/src/gpif/write/tables.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/binary.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/container.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/detect.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/gp/mod.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/gpif/mod.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/plugin.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/lib.rs",
+      "target": "file:crates/oxiguitar-formats/src/xml.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/src/xml.rs",
+      "target": "file:crates/oxiguitar-formats/src/error.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/tests/gp5_round_trip.rs",
+      "target": "file:crates/oxiguitar-formats/tests/corpus.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/tests/host.rs",
+      "target": "file:crates/oxiguitar-formats/tests/corpus.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/tests/round_trip.rs",
+      "target": "file:crates/oxiguitar-formats/tests/corpus.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:crates/oxiguitar-formats/tests/wire.rs",
+      "target": "file:crates/oxiguitar-formats/tests/corpus.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
     }
   ],
   "layers": [
