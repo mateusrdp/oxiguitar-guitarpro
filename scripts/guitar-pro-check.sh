@@ -9,15 +9,17 @@
 # song in every format (fixtures/gp/), each converted to .gp and to .gp5 by this
 # build's Guitar Pro plugins, with what each conversion lost in
 # OUT/conversions.txt. OUT is fixtures/guitar-pro-check/ by default, the
-# copy kept in the repository (see its README.md and CONTRIBUTING.md); the
-# test builds attach the same files as "guitar-pro-check".
+# copy kept in the repository (see its README.md and CONTRIBUTING.md).
 #
 # The conversion is OxiGuitar's command line, installed from the same git
-# tag as the SDK into target/check/ with the plugins built here beside it
-# (the folder the program looks in: lib/oxiguitar/plugins).
+# tag as the SDK (read from Cargo.toml; OXIGUITAR_TAG picks another) into
+# target/check/ with the plugins built here beside it (the folder the
+# program looks in: lib/oxiguitar/plugins).
 set -eu
 out=${1:-fixtures/guitar-pro-check}
-tag=${OXIGUITAR_TAG:-v0.11.0}
+sdk_tag=$(sed -n 's/^oxiguitar-plugin = {.* tag = "\(v[^"]*\)".*/\1/p' Cargo.toml)
+tag=${OXIGUITAR_TAG:-$sdk_tag}
+[ -n "$tag" ] || { echo "guitar-pro-check.sh: no SDK tag in Cargo.toml" >&2; exit 2; }
 root=target/check
 cli=$root/bin/oxiguitar-cli
 cargo install --locked --root "$root" --git https://github.com/mateusrdp/oxiguitar --tag "$tag" oxiguitar-cli
@@ -39,4 +41,5 @@ rm -f "$out"/*.gp "$out"/*.gp5
     "$cli" convert "$f" "$out/test-song-from-${f##*.}.gp5"
   done
 } | sed "s|$(pwd)/||g" > "$out/conversions.txt"
-echo "$(ls "$out"/*.gp "$out"/*.gp5 | wc -l) files in $out"
+set -- "$out"/*.gp "$out"/*.gp5
+echo "$# files in $out"
