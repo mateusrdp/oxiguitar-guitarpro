@@ -202,7 +202,7 @@ fn tied_notes_keep_their_fret() {
     let xml = gpif_writer::score_gpif(Dialect::Gp6);
     let at = xml.find("destination=\"true\"").unwrap();
     let fret = at + xml[at..].find("<Fret>2</Fret>").unwrap();
-    let mut damaged = xml.clone();
+    let mut damaged = xml;
     damaged.replace_range(fret..fret + "<Fret>2</Fret>".len(), "<Fret>7</Fret>");
     let imported = read(&gpif_writer::bcfs(&[("score.gpif", damaged.into_bytes())])).unwrap();
     check_song(&imported.score, 7);

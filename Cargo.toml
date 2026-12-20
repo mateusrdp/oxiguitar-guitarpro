@@ -9,7 +9,7 @@ members = ["crates/*", "plugins/*"]
 exclude = ["fuzz"]
 
 [workspace.package]
-version = "0.5.2"
+version = "0.5.3"
 edition = "2024"
 # Rust from rustup, raised only when something needs it (CONTRIBUTING.md).
 rust-version = "1.99"
@@ -20,14 +20,14 @@ homepage = "https://github.com/mateusrdp/oxiguitar-guitarpro"
 publish = false
 
 [workspace.dependencies]
-# OxiGuitar's SDK and score model, by git tag: interface 1.6 (the rest of
-# the palette) at v0.17.0. Nothing of OxiGuitar's is on crates.io. The
+# OxiGuitar's SDK and score model, from its repository at the tag of its
+# newest release (the plugin interface the manifests ask for). Nothing of
+# OxiGuitar's is on crates.io. The
 # readers read into the core's model and convert it for the plugin interface.
-# Now at v0.25.0 (plugin interface 3.0, mateusrdp/oxiguitar#358).
-oxiguitar-model = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
-oxiguitar-plugin-api = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
-oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
-oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
+oxiguitar-model = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.3" }
+oxiguitar-plugin-api = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.3" }
+oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.3" }
+oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.3" }
 oxiguitar-formats = { path = "crates/oxiguitar-formats" }
 serde_json = "1"
 # Guitar Pro 7/8 files are ZIP archives. No default features: they build

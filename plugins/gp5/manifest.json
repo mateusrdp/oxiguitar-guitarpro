@@ -1,8 +1,8 @@
 {
-  "interface": "3.0",
+  "interface": "3.3",
   "id": "oxiguitar.gp5",
   "name": "Guitar Pro 5",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Reads and writes Guitar Pro 5 files (.gp5).",
   "authors": ["Mateus Rocha de Paula", "The OxiGuitar contributors"],
   "license": "GPL-3.0-or-later",
