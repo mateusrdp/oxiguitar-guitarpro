@@ -2,7 +2,7 @@
 
 Every file reader, and the .gp writer, is fuzzed with [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) (libFuzzer): a malformed file may fail to open, but must never crash, hang or run out of memory (FMT-1). M1's gate is six hours per reader without a crash.
 
-This folder is its own Cargo workspace, outside the main one, and needs nightly Rust. The score model and the plugin SDK come from OxiGuitar's repository by git tag (v0.11.0), as in the main workspace.
+This folder is its own Cargo workspace, outside the main one, and needs nightly Rust. The score model and the plugin SDK come from OxiGuitar's repository by git tag, as in the main workspace.
 
 ## Targets
 
