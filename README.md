@@ -57,7 +57,7 @@ The maintainer releases with the Release button in [oxiguitar-packages](https://
 
 ## History
 
-These plugins lived in the OxiGuitar repository until its version 0.11.0. Their history came along (`git log` and `git blame` reach back to the first reader); an issue number such as `mateusrdp/oxiguitar#123` in an old commit message is in that repository.
+These plugins lived in the OxiGuitar repository at first. Their history came along (`git log` and `git blame` reach back to the first reader); an issue number such as `mateusrdp/oxiguitar#123` in an old commit message is in that repository.
 
 ## Credits
 
