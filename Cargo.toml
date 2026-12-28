@@ -34,7 +34,7 @@ serde_json = "1"
 # the zstd C library. zlib-rs is a pure-Rust deflate.
 zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 # XML for GPIF (Guitar Pro 6-8).
-quick-xml = "0.42"
+quick-xml = "0.43"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
